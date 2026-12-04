@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245b65">
+  <title>Seba Setu — Healthcare services</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/sebasetu-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.maateen.me/kalpurush/font.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-stack" aria-live="status"></div>
+  <!-- Scripts are ordered: icons/data, components, views, services, then controller. -->
+  <script defer src="js/core/icons.js"></script>
+  <script defer src="js/data/data.js"></script>
+  <script defer src="js/ui/components.js"></script>
+  <script defer src="js/pages/pages-auth.js"></script>
+  <script defer src="js/pages/pages-patient.js"></script>
+  <script defer src="js/pages/pages-community.js"></script>
+  <script defer src="js/pages/pages-portals.js"></script>
+  <script defer src="js/data/translations-bn.js"></script>
+  <script defer src="js/core/i18n.js"></script>
+  <script defer src="js/services/sebu.js"></script>
+  <script defer src="js/services/doctor-auth.js"></script>
+  <script defer src="js/ui/dropdown.js"></script>
+  <!-- Load dialog actions before the application controller. -->
+  <script defer src="js/ui/modals.js"></script>
+  <script defer src="js/core/app.js"></script>
+</body>
+</html>
