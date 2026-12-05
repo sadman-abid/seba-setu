@@ -14,6 +14,7 @@ This repository contains only the static frontend mockup for the Round 1 submiss
 
 ## AI and outside tools
 - AI tools used to help write code: Claude (Anthropic), Gemini (free model) via Google Antigravity
+- AI voiceover for the video pitch: ElevenLabs (free plan)
 - Outside tools: Google Fonts, VS Code
 
 ## License
